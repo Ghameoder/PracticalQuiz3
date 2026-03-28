@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System</title>
+  <script src="./script/aframe.min.js"></script>
+  <script src="./script/app.js" defer></script>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #02030a;
+      font-family: Arial, sans-serif;
+    }
+
+    a-scene {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <a-scene renderer="colorManagement: true; physicallyCorrectLights: true" background="color: #02030a">
+    <a-assets timeout="15000">
+      <img id="stars" src="./texture/2k_stars_milky_way.jpg" alt="Star field">
+      <img id="sun-map" src="./texture/2k_sun.jpg" alt="Sun texture">
+      <img id="mercury-map" src="./texture/2k_mercury.jpg" alt="Mercury texture">
+      <img id="venus-map" src="./texture/2k_venus_surface.jpg" alt="Venus surface texture">
+      <img id="venus-atmosphere" src="./texture/2k_venus_atmosphere.jpg" alt="Venus atmosphere texture">
+      <img id="earth-map" src="./texture/2k_earth_daymap.jpg" alt="Earth texture">
+      <img id="moon-map" src="./texture/2k_moon.jpg" alt="Moon texture">
+      <img id="mars-map" src="./texture/2k_mars.jpg" alt="Mars texture">
+      <img id="jupiter-map" src="./texture/2k_jupiter.jpg" alt="Jupiter texture">
+      <img id="saturn-map" src="./texture/2k_saturn.jpg" alt="Saturn texture">
+      <img id="saturn-ring" src="./texture/2k_saturn_ring_alpha.png" alt="Saturn ring texture">
+      <img id="uranus-map" src="./texture/2k_uranus.jpg" alt="Uranus texture">
+      <img id="neptune-map" src="./texture/2k_neptune.jpg" alt="Neptune texture">
+    </a-assets>
+
+    <a-entity id="universe"></a-entity>
+
+    <a-entity position="0 14 42" rotation="-15 0 0" mouse-wheel-zoom="minDistance: 10; maxDistance: 80; step: 2.5">
+      <a-camera wasd-controls-enabled="false"></a-camera>
+    </a-entity>
+  </a-scene>
+</body>
+</html>
